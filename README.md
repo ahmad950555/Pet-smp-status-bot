@@ -1,0 +1,1 @@
+# Pet-smp-status-bot
